@@ -19,6 +19,7 @@ A curated list of resources for learning Korean.
 * [Naver online dictionary](https://korean.dict.naver.com/english) 
 * [EBS Durian 표준한국어](https://www.ebs.co.kr/durian/kr/course?language=standardKorean)
 * [Tubelang](https://tubelang.com)
+* [TOPIK II Writing Checker](https://yeogreenji.github.io/topik-writing/) -- free; counts 원고지 cells and flags -요/-습니다 endings in Q53/Q54 answers
 
 ## Radio
 
