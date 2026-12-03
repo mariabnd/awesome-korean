@@ -58,6 +58,7 @@ A curated list of resources for learning Korean.
 * [네이버 사전](https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%82%AC%EC%A0%84/id673085116)
 * [파파고](https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84-%ED%8C%8C%ED%8C%8C%EA%B3%A0-ai-%ED%86%B5%EB%B2%88%EC%97%AD/id1147874819)
 * [Google translate](https://apps.apple.com/kr/app/google-%EB%B2%88%EC%97%AD/id414706506) (camera function)
+* [LiveBridge](https://play.google.com/store/apps/details?id=local.livebridge.free) (Android; shows the recognized Korean and its translation over a compatible video or livestream)
 
 ### Language exchange
 
