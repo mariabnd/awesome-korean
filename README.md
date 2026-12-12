@@ -19,6 +19,7 @@ A curated list of resources for learning Korean.
 * [Naver online dictionary](https://korean.dict.naver.com/english) 
 * [EBS Durian 표준한국어](https://www.ebs.co.kr/durian/kr/course?language=standardKorean)
 * [Tubelang](https://tubelang.com)
+* [K-drama searches by US state](https://mydramadb.com/ko/articles/most-searched-k-drama-in-every-us-state) -- read the charts in Korean and check your understanding with the English edition
 
 ## Radio
 
