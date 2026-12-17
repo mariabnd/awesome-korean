@@ -19,6 +19,7 @@ A curated list of resources for learning Korean.
 * [Naver online dictionary](https://korean.dict.naver.com/english) 
 * [EBS Durian 표준한국어](https://www.ebs.co.kr/durian/kr/course?language=standardKorean)
 * [Tubelang](https://tubelang.com)
+* [Korean Romanize](https://korean-romanize.pages.dev) - Free Hangul to Revised Romanization converter for names, addresses and place names (no signup)
 
 ## Radio
 
