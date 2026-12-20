@@ -19,6 +19,7 @@ A curated list of resources for learning Korean.
 * [Naver online dictionary](https://korean.dict.naver.com/english) 
 * [EBS Durian 표준한국어](https://www.ebs.co.kr/durian/kr/course?language=standardKorean)
 * [Tubelang](https://tubelang.com)
+* [MalmunClick](https://henry88587113-tech.github.io/korean-click-flow/) - free Korean learning site with digital textbooks, typing, sentence-ordering, listening and vocabulary games, a 466-question maze escape room, and an AI avatar tutor for voice or text chat
 
 ## Radio
 
