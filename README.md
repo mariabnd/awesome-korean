@@ -10,6 +10,7 @@ A curated list of resources for learning Korean.
 * 이화 한국어
 * 연세 한국어
 * 비타민 한국어
+* [COU Hangul Workbook](https://newlife0214509-ome.github.io/en-books.html) - 100-page printable Hangul writing and coloring workbook with a free 5-page sampler (Japanese / Vietnamese / Mongolian / Simplified Chinese)
 
 ## Websites
 
